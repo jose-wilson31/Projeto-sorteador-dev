@@ -1,0 +1,109 @@
+* {
+    font-family: "Roboto Condensed", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000000;
+}
+
+img {
+    width: 583px;
+    height: 374px;
+}
+
+#image-1 {
+    text-align: center;
+    margin: 60px 0 60px 0;
+
+}
+
+p {
+    font-weight: 400;
+    font-style: normal;
+    font-size: 32px;
+    line-height: 100%;
+    color: #ffffff;
+    text-align: center;
+    margin: 0 0 10px 0;
+}
+
+#caixa-input {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.input-min,
+.input-max {
+    width: 300px;
+    height: 60px;
+    font-weight: 700;
+    font-size: 22px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.20);
+    text-decoration: none;
+    color: #ffffff;
+    text-align: center;
+    padding: 0;
+}
+
+main {
+    text-align: center;
+}
+
+button {
+    width: 342px;
+    height: 60px;
+    background: #aec346 35%;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 2.5px;
+    margin-top: 80px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: rgba(174, 195, 70, 0.80);
+}
+
+.result {
+    text-align: center;
+    margin-top: 30px;
+}
+
+h3 {
+    color: #ffffff;
+    font-size: 36px;
+    line-height: 2.5px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+#input-2 {
+    width: 300px;
+    height: 60px;
+    font-weight: 700;
+    font-size: 22px;
+    border-radius: 14px;
+    background: green;
+    opacity: 90%;
+    color: #000000;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 2.5px;
+    text-align: center;
+    padding: 0;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
